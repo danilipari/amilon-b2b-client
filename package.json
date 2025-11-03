@@ -37,7 +37,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/danilipari/amilon-b2b-client.git"
+    "url": "git+https://github.com/danilipari/amilon-b2b-client.git"
   },
   "homepage": "https://github.com/danilipari/amilon-b2b-client#readme",
   "bugs": {
