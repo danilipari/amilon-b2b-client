@@ -1,0 +1,35 @@
+# Source files (not needed in published package)
+src/
+codegen/
+examples/
+docs/
+
+# Configuration
+tsconfig.json
+tsup.config.ts
+.gitignore
+
+# Development files
+*.test.ts
+*.spec.ts
+tests/
+coverage/
+
+# Documentation (keep only README and LICENSE)
+CONTRIBUTING.md
+ARCHITECTURE.md
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Git
+.git/
+.github/
