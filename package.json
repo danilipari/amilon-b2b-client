@@ -1,6 +1,6 @@
 {
   "name": "amilon-b2b-client",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "TypeScript SDK for Amilon B2B API - Modern, type-safe client library",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
